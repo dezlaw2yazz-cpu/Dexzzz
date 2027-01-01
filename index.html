@@ -3,94 +3,40 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dexzzz</title>
+<title>Neal Lourissey</title>
 <style>
-  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-  body{background:radial-gradient(circle at top,#1d4ed8 0%,#0f2a6b 35%,#050b24 75%,#020617 100%);min-height:100vh;color:white;overflow-x:hidden}
-  .sulur{position:fixed;top:0;height:100vh;width:85px;z-index:1;pointer-events:none;filter:drop-shadow(0 0 7px #38bdf8)}
-  .kiri{left:0}.kanan{right:0;transform:scaleX(-1)}
-  .wrap{max-width:420px;margin:auto;padding:24px 62px 40px;position:relative;z-index:2}
-  .pembuka{text-align:center;padding:40px 10px 10px}
-  .pembuka h1{font-size:32px;letter-spacing:1px}
-  .pembuka p{opacity:.8;line-height:1.7;margin-top:12px;font-size:15px}
-  .garis{width:60px;height:3px;background:#38bdf8;margin:24px auto;border-radius:99px;box-shadow:0 0 12px #38bdf8}
-  .card{text-align:center;padding:28px 16px;border:1px solid rgba(56,189,248,.45);border-radius:24px;background:rgba(255,255,255,.07);margin:22px 0}
-  .card p{opacity:.85;line-height:1.7;font-size:15px}
-  .avatar{width:96px;height:96px;margin:auto;border-radius:50%;background:#0c1e4a;border:2px solid #38bdf8;display:flex;align-items:center;justify-content:center;font-size:46px;box-shadow:0 0 22px rgba(56,189,248,.65)}
-  .card h2{margin:14px 0 8px;font-size:24px}
-  .card a.link{color:#7dd3fc;text-decoration:none;font-weight:bold;word-break:break-all}
-  h3{text-align:center;margin:30px 0 14px;font-size:18px;letter-spacing:2px}
-  .btn{display:block;text-align:center;text-decoration:none;color:white;background:linear-gradient(135deg,#2563eb,#38bdf8);padding:16px;border-radius:14px;font-weight:bold;margin:11px 0;box-shadow:0 8px 20px rgba(37,99,235,.55)}
-  .btn.garis2{background:rgba(255,255,255,.06);border:1px solid rgba(125,211,252,.55);box-shadow:none}
-  .btn:active{transform:scale(.97)}
-  .stats{display:flex;justify-content:space-around;margin-top:20px}
-  .stats b{font-size:20px;display:block}
-  .stats span{font-size:12px;opacity:.7}
-  footer{text-align:center;padding:30px 0 10px;font-size:13px;opacity:.6;line-height:1.7}
+  body{margin:0;min-height:100vh;background:#0a0f0a;color:#eaffea;font-family:Arial,sans-serif;display:flex;justify-content:center;padding:24px 14px;box-sizing:border-box}
+  .card{width:100%;max-width:420px;background:#101a10;border:2px solid #2ecc71;border-radius:24px;padding:28px 22px;text-align:center;box-shadow:0 0 25px #2ecc7155}
+  .avatar{font-size:64px}
+  h1{margin:10px 0 4px}
+  .user{color:#2ecc71;font-weight:bold}
+  .stats{display:flex;justify-content:space-around;margin:22px 0}
+  .stats b{display:block;font-size:18px}
+  .stats span{font-size:12px;opacity:.8}
+  h3{margin:26px 0 6px;letter-spacing:2px}
+  .link{display:block;margin:12px 0;padding:14px;background:#162416;border:1px solid #2ecc71;border-radius:14px;color:#eaffea;text-decoration:none;font-weight:bold}
+  .link:active{background:#2ecc71;color:#000}
 </style>
 </head>
 <body>
-<svg class="sulur kiri" viewBox="0 0 100 800" preserveAspectRatio="none">
-  <path d="M55,0 C20,70 85,110 45,175 C10,230 80,270 50,340 C20,410 85,450 45,520 C15,580 80,620 50,690 C35,735 60,770 40,800" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
-  <path d="M55,0 C85,60 15,120 55,190 C90,250 15,310 55,380 C90,445 20,500 55,570 C85,630 25,700 55,800" fill="none" stroke="#7dd3fc" stroke-width="3" opacity=".8" stroke-linecap="round"/>
-  <circle cx="48" cy="150" r="14" fill="none" stroke="#38bdf8" stroke-width="4"/>
-  <circle cx="55" cy="330" r="17" fill="none" stroke="#38bdf8" stroke-width="4"/>
-  <circle cx="45" cy="545" r="15" fill="none" stroke="#38bdf8" stroke-width="4"/>
-  <circle cx="58" cy="705" r="18" fill="none" stroke="#38bdf8" stroke-width="4"/>
-</svg>
-<svg class="sulur kanan" viewBox="0 0 100 800" preserveAspectRatio="none">
-  <path d="M55,0 C20,70 85,110 45,175 C10,230 80,270 50,340 C20,410 85,450 45,520 C15,580 80,620 50,690 C35,735 60,770 40,800" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
-  <path d="M55,0 C85,60 15,120 55,190 C90,250 15,310 55,380 C90,445 20,500 55,570 C85,630 25,700 55,800" fill="none" stroke="#7dd3fc" stroke-width="3" opacity=".8" stroke-linecap="round"/>
-  <circle cx="48" cy="150" r="14" fill="none" stroke="#38bdf8" stroke-width="4"/>
-  <circle cx="55" cy="330" r="17" fill="none" stroke="#38bdf8" stroke-width="4"/>
-  <circle cx="45" cy="545" r="15" fill="none" stroke="#38bdf8" stroke-width="4"/>
-  <circle cx="58" cy="705" r="18" fill="none" stroke="#38bdf8" stroke-width="4"/>
-</svg>
-<div class="wrap">
-  <div class="pembuka">
-    <h1>Selamat Datang</h1>
-    <p>Thanks udah mampir ke sini.<br>Di bawah ada akun, menu,<br>dan VT terbaru.<br><br>Scroll pelan-pelan ya 👇</p>
-    <div class="garis"></div>
+<div class="card">
+  <div class="avatar">🌿</div>
+  <h1>Neal Lourissey</h1>
+  <div class="user">@dexzzyz</div>
+  <p>iseng aja sih</p>
+
+  <div class="stats">
+    <div><b>1,4 rb</b><span>Mengikuti</span></div>
+    <div><b>1,1 rb</b><span>Pengikut</span></div>
+    <div><b>10,2 rb</b><span>Suka</span></div>
   </div>
-  <div class="card">
-    <div class="avatar">💎</div>
-    <h2>@dexnonsex</h2>
-    <a class="link" href="https://www.tiktok.com/@dexnonsex" target="_blank">tiktok.com/@dexnonsex</a>
-    <div class="stats">
-      <div><b>0</b><span>Mengikuti</span></div>
-      <div><b>0</b><span>Pengikut</span></div>
-      <div><b>0</b><span>Suka</span></div>
-    </div>
-  </div>
-  <h3>MENU</h3>
-  <a class="btn" href="https://www.tiktok.com/@dexnonsex" target="_blank">Follow</a>
-  <a class="btn garis2" href="#vt">Lihat VT Terbaru</a>
-  <a class="btn garis2" href="#pinned">VT Paling Rame</a>
-  <a class="btn garis2" href="https://www.tiktok.com/@dexnonsex" target="_blank">Komen / Request</a>
-  <div class="card">
-    <h2>Tentang</h2>
-    <p>Ini tempat buat naruh<br>link akun dan VT terbaru.<br><br>Nanti VT baru bakal<br>diupdate di sini terus.<br>Jangan lupa cek lagi ya.</p>
-  </div>
-  <h3 id="vt">VT TERBARU</h3>
-  <div class="card">
-    <p style="font-size:18px;opacity:1">Cek VT ku yok 👇</p>
-    <a class="btn" href="https://www.tiktok.com/@dexnonsex/video/7724349228742495509" target="_blank">🎬 Link VT TikTok Ku</a>
-  </div>
-  <h3 id="pinned">PINNED</h3>
-  <a class="btn garis2" href="#">⭐ VT Paling Rame</a>
-  <a class="btn garis2" href="#">🔥 VT yang Lagi Naik</a>
-  <a class="btn garis2" href="#">📌 VT Pertama</a>
-  <div class="card">
-    <h2>Request</h2>
-    <p>Mau request VT berikutnya?<br>Komen aja di VT terbaru.<br><br>Yang paling banyak<br>diminta bakal dibikin duluan.</p>
-    <a class="btn" href="https://www.tiktok.com/@dexnonsex" target="_blank">Komen Sekarang</a>
-  </div>
-  <div class="card">
-    <h2>Penutup</h2>
-    <p>Udah sampe bawah nih.<br>Thanks banget udah scroll<br>sampe sini.<br><br>Jangan lupa follow<br>biar gak ketinggalan VT baru.</p>
-    <a class="btn" href="https://www.tiktok.com/@dexnonsex" target="_blank">Follow Dulu Yuk</a>
-  </div>
-  <footer>💎 Dexzzz 💎<br>Thanks udah mampir</footer>
+
+  <a class="link" href="https://www.tiktok.com/@dexzzyz" target="_blank">🎵 TikTok @dexzzyz</a>
+
+  <h3>PINNED 📌</h3>
+  <a class="link" href="https://vt.tiktok.com/YSJQCdjX1A/" target="_blank">📱 rating hp part 1 • 1,4 rb</a>
+  <a class="link" href="https://vt.tiktok.com/YSJQC8emt5/" target="_blank">👧 cewek: • 5,6 rb</a>
+  <a class="link" href="https://vt.tiktok.com/YSJQCNtGJd/" target="_blank">😀 kalian mau emoji ini • 1,4 rb</a>
 </div>
 </body>
 </html>
